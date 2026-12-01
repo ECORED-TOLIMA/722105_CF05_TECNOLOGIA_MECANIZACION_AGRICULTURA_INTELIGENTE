@@ -159,44 +159,44 @@
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img17.svg", alt="").img100.m-auto
-                  h4.text-center Cárter
-                  p.text-center Depósito ubicado en la parte inferior del motor, donde se almacena el aceite lubricante.
+                  h4.text-center Depósito de aceite hidráulico
+                  p.text-center Almacena el fluido que utiliza el sistema para transmitir la energía.
                 .tarjeta.tarjeta--slyder.p-4
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img18.svg", alt="").img100.m-auto
-                  h4.text-center Bomba de aceite
-                  p.text-center Impulsa el aceite y permite que circule por los conductos del sistema, manteniendo la presión necesaria para su distribución.
+                  h4.text-center Bomba hidráulica
+                  p.text-center Impulsa el aceite y genera el caudal necesario para el funcionamiento del circuito.
                 .tarjeta.tarjeta--slyder.p-4
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img19.svg", alt="").img100.m-auto
-                  h4.text-center Colador de aceite
-                  p.text-center Retiene partículas de mayor tamaño antes de que el aceite ingrese a la bomba, contribuyendo a proteger sus componentes.
+                  h4.text-center Filtro hidráulico
+                  p.text-center Retiene partículas e impurezas presentes en el aceite para proteger los componentes.
                 .tarjeta.tarjeta--slyder.p-4
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img20.svg", alt="").img100.m-auto
-                  h4.text-center Filtro de aceite
-                  p.text-center Retiene partículas e impurezas presentes en el lubricante para evitar que circulen por el motor y ocasionen desgaste.
+                  h4.text-center Válvulas de control
+                  p.text-center Regulan el paso, la dirección y, según su función, la presión del aceite dentro del circuito.
                 .tarjeta.tarjeta--slyder.p-4
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img21.svg", alt="").img100.m-auto
-                  h4.text-center Conductos de lubricación
-                  p.text-center Permiten transportar y distribuir el aceite hacia los diferentes componentes internos del motor.
+                  h4.text-center Tuberías y mangueras
+                  p.text-center Conducen el aceite entre los diferentes componentes del sistema.
                 .tarjeta.tarjeta--slyder.p-4
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img22.svg", alt="").img100.m-auto
-                  h4.text-center Válvula reguladora de presión
-                  p.text-center Controla la presión del aceite y evita que supere los valores establecidos para el funcionamiento del sistema.
+                  h4.text-center Cilindros hidráulicos
+                  p.text-center Transforman la presión del aceite en movimiento lineal para accionar mecanismos y elevar o descender implementos.
                 .tarjeta.tarjeta--slyder.p-4
                   .row.justify-content-center.mb-3
                     .col-6.col-lg-6
                       img(src="@/assets/curso/temas/t4/img23.svg", alt="").img100.m-auto
-                  h4.text-center Enfriador de aceite
-                  p.text-center En los motores que lo incorporan.
+                  h4.text-center Acoplamientos hidráulicos
+                  p.text-center Permiten conectar los implementos al circuito hidráulico del tractor para suministrarles aceite a presión.
     .row.justify-content-center.mb-4(data-aos="flip-up")
       .col-lg-10.col-12
         .titulo-sexto.color-acento-contenido
@@ -306,10 +306,10 @@
       .row.justify-content-center
         .col-10
           figure.desktop
-            img(src='@/assets/curso/temas/t4/img35.svg', alt='La figura 8 representa los principales componentes de un sistema hidráulico: depósito de aceite, bomba hidráulica, válvulas de control, filtro, tuberías y conexiones, y cilindro hidráulico. También indica la circulación del aceite dentro del circuito.')
+            img(src='@/assets/curso/temas/t4/img35.svg', alt='La figura 9 representa un tractor agrícola con una sección esquemática del sistema de transmisión. Identifica el embrague, la caja de cambios, el eje de transmisión, el diferencial, la reducción final y la toma de fuerza (TDF).')
       .col-12.mb-0
         figure.movil
-          img(src='@/assets/curso/temas/t4/img36.svg', alt='La figura 8 representa los principales componentes de un sistema hidráulico: depósito de aceite, bomba hidráulica, válvulas de control, filtro, tuberías y conexiones, y cilindro hidráulico. También indica la circulación del aceite dentro del circuito.')
+          img(src='@/assets/curso/temas/t4/img36.svg', alt='La figura 9 representa un tractor agrícola con una sección esquemática del sistema de transmisión. Identifica el embrague, la caja de cambios, el eje de transmisión, el diferencial, la reducción final y la toma de fuerza (TDF).')
     .row.justify-content-center.align-items-center.mb-4
       .col.col-lg-1.col-6.col-md-6.order-lg-1.order-1.mb-lg-0.mb-3.d-none.d-lg-block
         figure
@@ -448,10 +448,10 @@
       .row.justify-content-center
         .col-10
           figure.desktop
-            img(src='@/assets/curso/temas/t4/img51.svg', alt='La figura 8 representa los principales componentes de un sistema hidráulico: depósito de aceite, bomba hidráulica, válvulas de control, filtro, tuberías y conexiones, y cilindro hidráulico. También indica la circulación del aceite dentro del circuito.')
+            img(src='@/assets/curso/temas/t4/img51.svg', alt='La figura 10 representa un sistema de dirección asistida hidráulicamente de un tractor agrícola. Identifica el volante, la columna de dirección, la válvula de control, la bomba hidráulica, el cilindro hidráulico y el depósito de aceite.')
       .col-12.mb-0
         figure.movil
-          img(src='@/assets/curso/temas/t4/img52.svg', alt='La figura 8 representa los principales componentes de un sistema hidráulico: depósito de aceite, bomba hidráulica, válvulas de control, filtro, tuberías y conexiones, y cilindro hidráulico. También indica la circulación del aceite dentro del circuito.')
+          img(src='@/assets/curso/temas/t4/img52.svg', alt='La figura 10 representa un sistema de dirección asistida hidráulicamente de un tractor agrícola. Identifica el volante, la columna de dirección, la válvula de control, la bomba hidráulica, el cilindro hidráulico y el depósito de aceite.')
     .row.justify-content-center.align-items-center.mb-4
       .col.col-lg-1.col-6.col-md-6.order-lg-1.order-1.mb-lg-0.mb-3.d-none.d-lg-block
         figure

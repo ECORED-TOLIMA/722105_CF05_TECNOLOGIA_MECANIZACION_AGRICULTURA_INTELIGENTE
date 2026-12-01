@@ -29,7 +29,7 @@
     p.mb-4 El sistema de admisión está integrado por diferentes componentes que permiten captar el aire del ambiente, retirar las partículas contaminantes y conducirlo hasta los cilindros. Entre los principales se encuentran:
     .row.justify-content-center.align-items-center.mb-4
       .col-lg-10.col-12
-        p.mb-4 En los tractores y otras máquinas agrícolas, la energía eléctrica se utiliza para alimentar diferentes sistemas y dispositivos. Entre sus principales aplicaciones se encuentran:
+        //- p.mb-4 En los tractores y otras máquinas agrícolas, la energía eléctrica se utiliza para alimentar diferentes sistemas y dispositivos. Entre sus principales aplicaciones se encuentran:
         .row.justify-content-center.align-items-center.mb-0(data-aos="flip-up")
           .col-lg-7.col-12.mb-md-0.order-lg-1.order-2.mb-lg-0
             LineaTiempoD.color-acento-botones.especial

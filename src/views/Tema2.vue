@@ -120,22 +120,22 @@
             tbody
               tr
                 td.td-c01(data-aos="fade-down") Depósito hidráulico
-                td.td-c01(data-aos="fade-down") almacena el fluido utilizado por el sistema.
+                td.td-c01(data-aos="fade-down") Almacena el fluido utilizado por el sistema.
               tr
                 td(data-aos="fade-down") Bomba hidráulica
-                td(data-aos="fade-down") impulsa el fluido y proporciona el caudal necesario para el funcionamiento del sistema.
+                td(data-aos="fade-down") Impulsa el fluido y proporciona el caudal necesario para el funcionamiento del sistema.
               tr
                 td.td-c01(data-aos="fade-down") Filtros
-                td.td-c01(data-aos="fade-down") retienen partículas e impurezas que pueden afectar los componentes.
+                td.td-c01(data-aos="fade-down") Retienen partículas e impurezas que pueden afectar los componentes.
               tr
                 td(data-aos="fade-down") Válvulas de control
-                td(data-aos="fade-down") regulan o dirigen el flujo del fluido y permiten controlar los movimientos.
+                td(data-aos="fade-down") Regulan o dirigen el flujo del fluido y permiten controlar los movimientos.
               tr
                 td.td-c01(data-aos="fade-down") Cilindros hidráulicos
-                td.td-c01(data-aos="fade-down") transforman la energía hidráulica en movimiento lineal.
+                td.td-c01(data-aos="fade-down") Transforman la energía hidráulica en movimiento lineal.
               tr
                 td(data-aos="fade-down") Tuberías y mangueras
-                td(data-aos="fade-down") conducen el fluido entre los diferentes componentes.
+                td(data-aos="fade-down") Conducen el fluido entre los diferentes componentes.
     p.mb-4 El conocimiento de los fundamentos de hidráulica permite comprender cómo se transmite la fuerza mediante los fluidos y cómo funcionan los mecanismos que incorporan esta tecnología. También facilita la identificación de los componentes generales de un sistema hidráulico y la comprensión de las condiciones que pueden influir en su funcionamiento.
     .row.justify-content-center.mb-0
       .col.col-lg-1.col-6.col-md-6.order-lg-1.order-1.mb-lg-0.mb-3.d-none.d-lg-block
